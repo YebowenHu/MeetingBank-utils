@@ -71,3 +71,7 @@ Yebowen Hu, Tim Ganter, Hanieh Deilamsalehy, Franck Dernoncourt, Hassan Foroosh,
     publisher = "Association for Computational Linguistics",
 }
 ```
+
+## License
+
+This repository is licensed under the MIT License. See [LICENSE](LICENSE) for details.
